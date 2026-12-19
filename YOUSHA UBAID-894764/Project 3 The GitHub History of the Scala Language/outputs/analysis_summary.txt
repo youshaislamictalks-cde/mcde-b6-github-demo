@@ -1,0 +1,50 @@
+THE GITHUB HISTORY OF THE SCALA LANGUAGE
+Pull requests loaded: 6,200
+File-change records: 85,588
+Contributors: 467
+Pull requests with file data: 85,588 file-change rows
+
+Task 7 - Top 3 contributors to target file:
+    user  pull_requests
+ xeno-by             11
+retronym              5
+     soc              4
+
+Task 8 - Users among the latest 10 PRs affecting target file:
+bjornregnell, retronym, soc, starblood, xeno-by, zuvizudar
+
+Task 6 - Unique files changed in latest 10 pull requests:
+LICENSE
+doc/LICENSE.md
+doc/License.rtf
+project/VersionUtil.scala
+src/compiler/scala/reflect/reify/phases/Calculate.scala
+src/compiler/scala/tools/nsc/backend/jvm/BCodeHelpers.scala
+src/compiler/scala/tools/nsc/backend/jvm/PostProcessor.scala
+src/compiler/scala/tools/nsc/backend/jvm/analysis/BackendUtils.scala
+src/compiler/scala/tools/nsc/profile/AsyncHelper.scala
+src/compiler/scala/tools/nsc/profile/Profiler.scala
+src/compiler/scala/tools/nsc/symtab/classfile/ClassfileParser.scala
+src/compiler/scala/tools/nsc/typechecker/Contexts.scala
+src/library/scala/Predef.scala
+src/library/scala/concurrent/Lock.scala
+src/library/scala/util/Properties.scala
+src/reflect/scala/reflect/internal/pickling/ByteCodecs.scala
+src/reflect/scala/reflect/internal/tpe/GlbLubs.scala
+src/scaladoc/scala/tools/nsc/doc/html/page/Entity.scala
+src/scalap/decoder.properties
+test/files/neg/leibniz-liskov.check
+test/files/neg/leibniz-liskov.scala
+test/files/pos/leibniz-liskov.scala
+test/files/pos/leibniz_liskov.scala
+test/files/pos/parallel-classloader.scala
+test/files/pos/t10568/Converter.java
+test/files/pos/t10568/Impl.scala
+test/files/pos/t10686.scala
+test/files/pos/t5638/Among.java
+test/files/pos/t5638/Usage.scala
+test/files/pos/t9291.scala
+test/files/run/t8348.check
+test/files/run/t8348/TableColumn.java
+test/files/run/t8348/TableColumnImpl.java
+test/files/run/t8348/Test.scala
