@@ -1,0 +1,7 @@
+Project log created. Run etl_project.py to execute the ETL pipeline.
+2026-12-20 15:18:53: Preliminaries complete. Initiating ETL process
+2026-12-20 15:18:53: Data extraction complete. Initiating Transformation process
+2026-12-20 15:18:53: Data transformation complete. Initiating Loading process
+2026-12-20 15:18:53: Data saved to CSV file
+2026-12-20 15:18:53: Data loaded to Database as a table, Executing queries
+2026-12-20 15:18:53: Process Complete
